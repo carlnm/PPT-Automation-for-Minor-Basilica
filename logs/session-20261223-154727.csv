@@ -1,0 +1,8 @@
+time,event,state,detail
+2026-12-23T15:47:29.605,system,,Listening
+2026-12-23T15:47:45.893,operator,opening_hymn,next
+2026-12-23T15:47:50.303,operator,opening_hymn,resume
+2026-12-23T15:48:05.872,operator,opening_hymn,toggle
+2026-12-23T15:48:06.413,operator,opening_hymn,toggle
+2026-12-23T15:49:09.231,auto,sign_of_cross,"0.27s | I know the sun, I know the Holy Spirit."
+2026-12-23T15:49:24.276,auto,greeting,0.27s | The Lord be with you.

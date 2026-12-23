@@ -1,0 +1,308 @@
+[
+  {
+    "id": "opening_hymn",
+    "label": "Entrance Hymn (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  },
+  {
+    "id": "sign_of_cross",
+    "label": "Sign of the Cross",
+    "type": "spoken",
+    "cues": [
+      "and of the holy spirit"
+    ],
+    "lower_third": "Amen."
+  },
+  {
+    "id": "greeting",
+    "label": "Greeting",
+    "type": "spoken",
+    "cues": [
+      "communion of the holy spirit be with you all",
+      "grace to you and peace",
+      "the lord be with you"
+    ],
+    "lower_third": "And with your spirit."
+  },
+  {
+    "id": "penitential",
+    "label": "Penitential Act",
+    "type": "spoken",
+    "cues": [
+      "acknowledge our sins",
+      "let us acknowledge our sins"
+    ],
+    "lower_third": "Penitential Act"
+  },
+  {
+    "id": "absolution",
+    "label": "Absolution",
+    "type": "spoken",
+    "cues": [
+      "bring us to everlasting life"
+    ],
+    "lower_third": "Amen."
+  },
+  {
+    "id": "gloria",
+    "label": "Gloria (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": "Glory to God"
+  },
+  {
+    "id": "reading1",
+    "label": "First Reading",
+    "type": "spoken",
+    "cues": [
+      "a reading from"
+    ],
+    "lower_third": ""
+  },
+  {
+    "id": "reading1_end",
+    "label": "End of First Reading",
+    "type": "spoken",
+    "cues": [
+      "the word of the lord"
+    ],
+    "lower_third": "Thanks be to God."
+  },
+  {
+    "id": "psalm",
+    "label": "Responsorial Psalm (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  },
+  {
+    "id": "reading2",
+    "label": "Second Reading",
+    "type": "spoken",
+    "cues": [
+      "a reading from"
+    ],
+    "lower_third": ""
+  },
+  {
+    "id": "reading2_end",
+    "label": "End of Second Reading",
+    "type": "spoken",
+    "cues": [
+      "the word of the lord"
+    ],
+    "lower_third": "Thanks be to God."
+  },
+  {
+    "id": "alleluia",
+    "label": "Gospel Acclamation (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  },
+  {
+    "id": "gospel_greet",
+    "label": "Gospel Greeting",
+    "type": "spoken",
+    "cues": [
+      "the lord be with you"
+    ],
+    "lower_third": "And with your spirit."
+  },
+  {
+    "id": "gospel_announce",
+    "label": "Gospel Announcement",
+    "type": "spoken",
+    "cues": [
+      "a reading from the holy gospel according to"
+    ],
+    "lower_third": "Glory to you, O Lord."
+  },
+  {
+    "id": "gospel_end",
+    "label": "End of Gospel (locks for homily)",
+    "type": "spoken",
+    "cues": [
+      "the gospel of the lord"
+    ],
+    "lower_third": "Praise to you, Lord Jesus Christ.",
+    "lock_after": true
+  },
+  {
+    "id": "creed",
+    "label": "Profession of Faith",
+    "type": "spoken",
+    "cues": [
+      "i believe in one god"
+    ],
+    "lower_third": "Profession of Faith"
+  },
+  {
+    "id": "intercessions",
+    "label": "Prayer of the Faithful",
+    "type": "spoken",
+    "cues": [
+      "we pray to the lord",
+      "let us pray to the lord"
+    ],
+    "lower_third": "Lord, hear our prayer."
+  },
+  {
+    "id": "offertory",
+    "label": "Offertory Hymn (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  },
+  {
+    "id": "pray_brethren",
+    "label": "Invitation to Prayer",
+    "type": "spoken",
+    "cues": [
+      "pray brothers and sisters",
+      "pray brethren"
+    ],
+    "lower_third": "May the Lord accept the sacrifice..."
+  },
+  {
+    "id": "preface_greet",
+    "label": "Preface Dialogue 1",
+    "type": "spoken",
+    "cues": [
+      "the lord be with you"
+    ],
+    "lower_third": "And with your spirit."
+  },
+  {
+    "id": "lift_hearts",
+    "label": "Preface Dialogue 2",
+    "type": "spoken",
+    "cues": [
+      "lift up your hearts"
+    ],
+    "lower_third": "We lift them up to the Lord."
+  },
+  {
+    "id": "give_thanks",
+    "label": "Preface Dialogue 3",
+    "type": "spoken",
+    "cues": [
+      "let us give thanks to the lord our god"
+    ],
+    "lower_third": "It is right and just."
+  },
+  {
+    "id": "sanctus",
+    "label": "Holy, Holy (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": "Holy, Holy, Holy"
+  },
+  {
+    "id": "mystery",
+    "label": "Mystery of Faith",
+    "type": "spoken",
+    "cues": [
+      "the mystery of faith"
+    ],
+    "lower_third": "Memorial Acclamation"
+  },
+  {
+    "id": "great_amen",
+    "label": "Doxology",
+    "type": "spoken",
+    "cues": [
+      "forever and ever",
+      "for ever and ever"
+    ],
+    "lower_third": "Amen."
+  },
+  {
+    "id": "our_father",
+    "label": "Lord's Prayer",
+    "type": "spoken",
+    "cues": [
+      "we dare to say"
+    ],
+    "lower_third": "Our Father"
+  },
+  {
+    "id": "embolism",
+    "label": "Doxology after Our Father",
+    "type": "spoken",
+    "cues": [
+      "coming of our savior jesus christ"
+    ],
+    "lower_third": "For the kingdom, the power and the glory are yours, now and for ever."
+  },
+  {
+    "id": "peace",
+    "label": "Sign of Peace",
+    "type": "spoken",
+    "cues": [
+      "peace of the lord be with you always"
+    ],
+    "lower_third": "And with your spirit."
+  },
+  {
+    "id": "lamb",
+    "label": "Lamb of God (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": "Lamb of God"
+  },
+  {
+    "id": "behold",
+    "label": "Invitation to Communion",
+    "type": "spoken",
+    "cues": [
+      "called to the supper of the lamb"
+    ],
+    "lower_third": "Lord, I am not worthy..."
+  },
+  {
+    "id": "communion",
+    "label": "Communion Hymn (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  },
+  {
+    "id": "final_greet",
+    "label": "Final Greeting",
+    "type": "spoken",
+    "cues": [
+      "the lord be with you"
+    ],
+    "lower_third": "And with your spirit."
+  },
+  {
+    "id": "blessing",
+    "label": "Blessing",
+    "type": "spoken",
+    "cues": [
+      "the son and the holy spirit"
+    ],
+    "lower_third": "Amen."
+  },
+  {
+    "id": "dismissal",
+    "label": "Dismissal",
+    "type": "spoken",
+    "cues": [
+      "go in peace",
+      "go forth the mass is ended",
+      "go and announce the gospel"
+    ],
+    "lower_third": "Thanks be to God."
+  },
+  {
+    "id": "closing_hymn",
+    "label": "Recessional Hymn (manual)",
+    "type": "manual",
+    "cues": [],
+    "lower_third": ""
+  }
+]

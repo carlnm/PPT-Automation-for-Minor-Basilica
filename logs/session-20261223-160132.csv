@@ -1,0 +1,8 @@
+time,event,state,detail
+2026-12-23T16:01:32.829,system,,Listening
+2026-12-23T16:01:59.184,auto,greeting,0.26s | the Lord be with you.
+2026-12-23T16:03:16.511,auto,penitential,0.26s | Let us acknowledge our sins.
+2026-12-23T16:04:01.841,auto,absolution,"0.27s | My dear Almighty God, bring us to everlasting"
+2026-12-23T16:04:31.933,auto,reading1,0.26s | are reading from...
+2026-12-23T16:06:38.455,operator,reading1,toggle
+2026-12-23T16:06:38.999,operator,reading1,toggle

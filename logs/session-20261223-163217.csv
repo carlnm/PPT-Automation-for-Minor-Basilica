@@ -1,0 +1,25 @@
+time,event,state,detail
+2026-12-23T16:32:18.544,system,,Listening
+2026-12-23T16:32:23.841,auto,sign_of_cross,0.27s | father and of the son and of the Holy Spirit.
+2026-12-23T16:32:54.938,auto,greeting,0.26s | the Lord be with you.
+2026-12-23T16:32:59.950,auto,penitential,0.26s | Let us acknowledge our sins.
+2026-12-23T16:33:04.981,auto,absolution,0.26s | May Almighty God bring us to everlasting.
+2026-12-23T16:33:09.080,auto,reading1,0.26s | are reading from the book of Prasad.
+2026-12-23T16:33:59.479,operator,reading1,resume
+2026-12-23T16:34:19.290,auto,reading1_end,0.26s | the word of the Lord.
+2026-12-23T16:34:36.341,auto,reading2,0.26s | reading from the Holy Ghost.
+2026-12-23T16:35:04.907,operator,reading2_end,jump
+2026-12-23T16:35:17.638,operator,reading2_end,resume
+2026-12-23T16:35:23.119,operator,gospel_end,jump
+2026-12-23T16:35:30.520,operator,gospel_announce,jump
+2026-12-23T16:35:32.172,operator,reading2_end,jump
+2026-12-23T16:36:18.650,operator,gospel_greet,jump
+2026-12-23T16:36:37.542,operator,gospel_greet,resume
+2026-12-23T16:37:10.963,operator,gospel_end,jump
+2026-12-23T16:37:13.783,operator,gospel_end,resume
+2026-12-23T16:37:36.973,operator,gospel_end,resume
+2026-12-23T16:37:56.833,operator,creed,jump
+2026-12-23T16:38:14.934,auto,pray_brethren,0.25s | Free brothers and sisters
+2026-12-23T16:38:20.964,auto,preface_greet,0.26s | The Lord be with you.
+2026-12-23T16:38:24.983,auto,lift_hearts,0.26s | Lift up your heart.
+2026-12-23T16:38:29.996,auto,give_thanks,0.27s | Let us give thanks to the Lord our God.

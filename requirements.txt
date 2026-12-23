@@ -1,0 +1,11 @@
+faster-whisper
+sounddevice
+numpy
+rapidfuzz
+fastapi
+uvicorn[standard]
+python-pptx
+pywin32; sys_platform == "win32"
+# for tests only
+pytest
+httpx

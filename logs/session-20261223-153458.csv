@@ -1,0 +1,11 @@
+time,event,state,detail
+2026-12-23T15:35:03.696,operator,opening_hymn,jump
+2026-12-23T15:35:04.197,system,opening_hymn,WPS error: 566:592: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-12-23T15:35:06.680,operator,absolution,jump
+2026-12-23T15:35:07.204,system,absolution,WPS error: 566:592: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-12-23T15:35:16.013,operator,gloria,next
+2026-12-23T15:35:16.195,operator,reading1,next
+2026-12-23T15:35:16.528,system,reading1,WPS error: 566:592: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-12-23T15:35:17.045,system,reading1,WPS error: 566:592: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-12-23T15:35:19.080,operator,reading1_end,next
+2026-12-23T15:35:19.605,system,reading1_end,WPS error: 566:592: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)

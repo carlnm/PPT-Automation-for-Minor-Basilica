@@ -1,0 +1,23 @@
+time,event,state,detail
+2026-12-23T16:24:38.248,system,,Listening
+2026-12-23T16:24:43.541,auto,sign_of_cross,0.28s | the father and of the son and of the Holy Spirit.
+2026-12-23T16:24:56.560,auto,greeting,0.26s | Deloitte be with you
+2026-12-23T16:25:51.377,operator,offertory,jump
+2026-12-23T16:26:32.002,operator,pray_brethren,next
+2026-12-23T16:26:36.647,operator,preface_greet,next
+2026-12-23T16:26:41.422,operator,lift_hearts,next
+2026-12-23T16:26:42.789,operator,give_thanks,next
+2026-12-23T16:26:44.679,operator,sanctus,next
+2026-12-23T16:26:46.689,operator,mystery,next
+2026-12-23T16:26:50.199,operator,great_amen,next
+2026-12-23T16:26:52.131,operator,our_father,next
+2026-12-23T16:26:54.885,operator,embolism,next
+2026-12-23T16:26:57.156,operator,peace,next
+2026-12-23T16:26:58.627,operator,embolism,prev
+2026-12-23T16:26:59.070,operator,our_father,prev
+2026-12-23T16:26:59.205,system,our_father,"WPS error: 686:732: execution error: WPS did not come to the front, nothing typed (-2700)"
+2026-12-23T16:27:17.932,operator,our_father,resume
+2026-12-23T16:27:19.006,operator,our_father,resume
+2026-12-23T16:27:20.409,operator,our_father,resume
+2026-12-23T16:27:42.761,operator,embolism,next
+2026-12-23T16:27:46.165,operator,our_father,prev

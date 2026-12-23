@@ -1,0 +1,10 @@
+time,event,state,detail
+2026-12-23T16:20:53.834,system,,Listening
+2026-12-23T16:21:04.156,auto,sign_of_cross,0.29s | In the name of the Father and of the Son and of the Holy Spirit.
+2026-12-23T16:21:10.667,auto,greeting,0.26s | the Lord be with you
+2026-12-23T16:21:19.746,auto,penitential,0.26s | Let us acknowledge our sins.
+2026-12-23T16:21:30.780,auto,absolution,0.26s | May Almighty God bring us to everlasting
+2026-12-23T16:21:35.826,auto,reading1,0.26s | I'm reading from the book of
+2026-12-23T16:21:47.870,auto,reading1_end,0.26s | the way of the Lord.
+2026-12-23T16:22:14.510,operator,psalm,next
+2026-12-23T16:22:45.507,auto,gospel_greet,0.26s | The Lord be with you.

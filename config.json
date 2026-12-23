@@ -1,0 +1,16 @@
+{
+  "preset": "liturgy/sunday.json",
+  "model": "base.en",
+  "device": "cpu",
+  "compute_type": "int8",
+  "audio_device": 0,
+  "window_seconds": 3.0,
+  "step_seconds": 1.0,
+  "threshold": 82,
+  "lookahead": 2,
+  "cooldown_seconds": 6.0,
+  "port": 8765,
+  "deck": "test_deck.pptx",
+  "wps_app_name": "wpsoffice",
+  "return_focus": false
+}

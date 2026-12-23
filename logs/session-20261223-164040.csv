@@ -1,0 +1,19 @@
+time,event,state,detail
+2026-12-23T16:40:40.610,system,,Listening
+2026-12-23T16:41:12.317,auto,sign_of_cross,0.27s | the Father and of the Son and of the Holy Spirit.
+2026-12-23T16:41:31.183,auto,greeting,0.25s | The Lord be with you.
+2026-12-23T16:41:43.240,auto,penitential,0.26s | Let us acknowledge our sins.
+2026-12-23T16:41:54.295,auto,absolution,0.27s | May Almighty God bring us a everlasting life.
+2026-12-23T16:42:02.142,operator,gloria,next
+2026-12-23T16:42:12.921,auto,reading1,0.25s | reading from the book of the past.
+2026-12-23T16:42:39.019,auto,reading1_end,0.26s | the way of the Lord.
+2026-12-23T16:42:42.607,operator,psalm,jump
+2026-12-23T16:42:53.068,auto,reading2,0.26s | are reading from the holding God.
+2026-12-23T16:43:18.891,operator,reading2_end,jump
+2026-12-23T16:43:21.257,operator,alleluia,jump
+2026-12-23T16:43:32.491,operator,gospel_greet,jump
+2026-12-23T16:43:37.191,operator,alleluia,jump
+2026-12-23T16:43:42.376,auto,gospel_greet,0.26s | The Lord be with you.
+2026-12-23T16:44:02.461,auto,gospel_end,0.26s | The Gospel of the Lord.
+2026-12-23T16:44:11.724,operator,gospel_end,resume
+2026-12-23T16:44:19.522,auto,creed,0.26s | I believe in God the Father.

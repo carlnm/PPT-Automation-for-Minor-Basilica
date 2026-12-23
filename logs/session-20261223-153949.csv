@@ -1,0 +1,14 @@
+time,event,state,detail
+2026-12-23T15:39:52.813,operator,sign_of_cross,jump
+2026-12-23T15:40:01.730,operator,penitential,jump
+2026-12-23T15:40:01.878,operator,penitential,jump
+2026-12-23T15:40:06.097,operator,gloria,jump
+2026-12-23T15:40:09.080,operator,reading1,next
+2026-12-23T15:40:10.646,operator,reading1_end,next
+2026-12-23T15:40:11.980,operator,psalm,next
+2026-12-23T15:40:57.575,operator,reading2,next
+2026-12-23T15:40:59.149,operator,reading2_end,next
+2026-12-23T15:41:00.508,operator,alleluia,next
+2026-12-23T15:41:08.967,operator,alleluia,blank
+2026-12-23T15:41:15.589,operator,opening_hymn,jump
+2026-12-23T15:41:19.715,operator,sign_of_cross,next

@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Lower third</title>
+<style>
+body{margin:0;background:transparent;font-family:Segoe UI,Arial,sans-serif;overflow:hidden}
+#box{position:fixed;left:6%;right:6%;bottom:7%;padding:22px 36px;border-radius:12px;
+background:rgba(12,22,56,.85);color:#fff;font-size:42px;text-align:center;opacity:0;transition:opacity .25s;white-space:pre-line}
+#box.on{opacity:1}
+</style>
+<div id="box"></div>
+<script>
+const box = document.getElementById('box');
+function connect(){
+  const ws = new WebSocket(`ws://${location.host}/ws`);
+  let last = Date.now();
+  ws.onmessage = e => { const t = JSON.parse(e.data).overlay; if (t) box.textContent = t; box.classList.toggle('on', !!t); };
+  // If the controller dies, clear the text so nothing stays stuck on the stream.
+  ws.onclose = () => { box.classList.remove('on'); setTimeout(connect, 2000); };
+  // A frozen (not closed) controller: check it still answers.
+  const alive = setInterval(async () => {
+    try { await fetch('/overlay', {cache:'no-store', signal:AbortSignal.timeout(2000)}); }
+    catch { box.classList.remove('on'); ws.close(); clearInterval(alive); }
+  }, 3000);
+  ws.addEventListener('close', () => clearInterval(alive));
+}
+connect();
+</script>

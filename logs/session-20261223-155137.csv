@@ -1,0 +1,7 @@
+time,event,state,detail
+2026-12-23T15:51:37.740,system,,Listening
+2026-12-23T15:51:57.070,auto,greeting,0.27s | the Lord be with you.
+2026-12-23T15:52:27.235,operator,greeting,toggle
+2026-12-23T15:52:27.647,operator,greeting,toggle
+2026-12-23T15:52:34.191,auto,penitential,0.26s | Let us acknowledge our future.
+2026-12-23T15:52:55.252,auto,absolution,0.26s | Almighty God bring us to everlasting life.

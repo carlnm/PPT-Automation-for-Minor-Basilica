@@ -1,0 +1,35 @@
+time,event,state,detail
+2026-12-23T16:23:27.791,system,,Listening
+2026-12-23T16:23:29.171,heard,,0.37s | Bye! | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:30.290,heard,,"0.49s | Hi, I'm going to go. | waiting: Sign of the Cross; Greeting; Penitential Act"
+2026-12-23T16:23:32.186,heard,,"1.38s | I know you're not going to know, you're not going to know. | waiting: Sign of the Cross; Greeting; Penitential Act"
+2026-12-23T16:23:33.500,heard,,0.25s | Thank you. | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:35.516,heard,,0.27s | and I will see you in the next one. | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:37.528,heard,,1.28s | I will see you in the next one. | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:37.826,heard,,0.25s | the name of the father | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:38.884,heard,,0.31s | the name of the father and of the son and of the whole | waiting: Sign of the Cross; Greeting; Penitential Act
+2026-12-23T16:23:39.884,auto,sign_of_cross,0.30s | the Father and the Son and the Holy Spirit.
+2026-12-23T16:23:44.857,heard,sign_of_cross,0.26s | In an email | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:45.860,heard,sign_of_cross,0.26s | in the name of the father | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:46.907,heard,sign_of_cross,0.30s | in the name of the Father and of the Son and of the Son. | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:47.886,heard,sign_of_cross,0.28s | the Father and the Son and of the Holy Spirit. | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:48.885,heard,sign_of_cross,0.27s | of the Son and of the Holy Spirit. | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:49.872,heard,sign_of_cross,0.25s | Holy Spirit. | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:53.881,heard,sign_of_cross,0.24s | Hello | waiting: Greeting; Penitential Act; Absolution
+2026-12-23T16:23:54.901,auto,greeting,0.26s | the Lord be with you.
+2026-12-23T16:24:03.937,heard,greeting,0.26s | in the name of the | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:04.946,heard,greeting,0.27s | in the name of the father and of the son. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:05.960,heard,greeting,0.28s | the name of the Father and of the Son and of the Holy... | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:06.950,heard,greeting,0.27s | and of the sun and of the Holy Spirit. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:07.937,heard,greeting,0.26s | and the Holy Spirit. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:08.932,heard,greeting,0.25s | spirit. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:09.949,heard,greeting,0.26s | the Lord be with you. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:10.956,heard,greeting,0.26s | The Lord be with you. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:11.957,heard,greeting,0.26s | Lord be with you. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:12.970,heard,greeting,0.27s | Thank you. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:19.986,heard,greeting,0.25s | Bye bye. | waiting: Penitential Act; Absolution; First Reading
+2026-12-23T16:24:21.040,operator,penitential,next
+2026-12-23T16:24:25.576,heard,penitential,0.82s | I love you. I love you. | waiting: Absolution; First Reading; End of First Reading
+2026-12-23T16:24:29.008,heard,penitential,0.24s | You | waiting: Absolution; First Reading; End of First Reading
+2026-12-23T16:24:32.039,heard,penitential,0.26s | How many people can I? | waiting: Absolution; First Reading; End of First Reading
+2026-12-23T16:24:33.048,heard,penitential,0.27s | I want you to put in my eye. | waiting: Absolution; First Reading; End of First Reading
